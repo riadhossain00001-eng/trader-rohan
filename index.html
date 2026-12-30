@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07110f">
+<meta name="description" content="Trader Rohan — ট্রেডিং শিক্ষা, মার্কেট অ্যানালাইসিস ও রিস্ক ম্যানেজমেন্ট সম্পর্কে শিখুন।">
+<title>Trader Rohan | Logic-Based Trading Learning</title>
+<style>
+:root{--bg:#070d0c;--panel:#101b18;--panel2:#14251f;--green:#63e6a5;--green2:#1eae70;--white:#f4fff9;--muted:#b1c2ba;--line:#29483a;--gold:#f2d18d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#17432f 0,transparent 34%),radial-gradient(ellipse at 0% 42%,#10271d 0,transparent 28%),var(--bg);color:var(--white);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.72}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:19px 0;border-bottom:1px solid #ffffff18}.brand{font-size:22px;font-weight:950;letter-spacing:.6px}.brand span{color:var(--green)}.tag{font-size:11px;color:var(--green);border:1px solid #3b7557;border-radius:30px;padding:6px 12px;letter-spacing:1px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding:76px 0 65px}.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:6px 13px;border-radius:30px;background:#123323;border:1px solid #2d6348;color:var(--green);font-size:12px;font-weight:850;letter-spacing:.7px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font-size:clamp(38px,6vw,65px);line-height:1.13;letter-spacing:-1.5px;margin:20px 0 16px}h1 span,.green{color:var(--green)}.lead{font-size:17px;color:var(--muted);max-width:620px;margin:0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0 13px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:850;transition:.2s}.primary{background:var(--green);color:#062116;box-shadow:0 10px 28px #35d98b25}.primary:hover{transform:translateY(-2px);background:#83f2bb}.secondary{border:1px solid #47745d;background:#10231b}.small{font-size:12px;color:#9eb3a7}
+.visual{position:relative;background:linear-gradient(145deg,#17452f,#0a1711 72%);border:1px solid #397451;border-radius:25px;padding:23px;min-height:340px;box-shadow:0 25px 65px #0008;overflow:hidden}.visual:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #63e6a51c;border-radius:50%;right:-75px;top:-90px;box-shadow:0 0 0 25px #63e6a50a,0 0 0 50px #63e6a507}.vtop,.vbottom{display:flex;justify-content:space-between;gap:10px;color:#c4dfcf;font-size:12px;position:relative;z-index:1}.chart{height:190px;display:flex;align-items:end;gap:10px;padding:0 7px 8px;margin-top:26px;border-bottom:1px solid #80bd9940;position:relative;z-index:1}.bar{flex:1;border-radius:7px 7px 2px 2px;background:linear-gradient(180deg,#75f0b7,#187d50);box-shadow:0 0 18px #45d99018}.bar:nth-child(1){height:28%}.bar:nth-child(2){height:43%}.bar:nth-child(3){height:35%}.bar:nth-child(4){height:59%}.bar:nth-child(5){height:48%}.bar:nth-child(6){height:72%}.bar:nth-child(7){height:64%}.bar:nth-child(8){height:91%}.vbottom{margin-top:15px;color:#a9c8b6}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 auto 25px}.trust div{border:1px solid var(--line);background:#0e1b16;border-radius:13px;padding:15px;text-align:center;color:var(--muted);font-size:13px}.trust b{display:block;color:var(--green);font-size:15px;margin-bottom:2px}
+section{padding:58px 0}.heading{text-align:center;max-width:760px;margin:0 auto 33px}.heading h2{font-size:clamp(27px,4vw,39px);line-height:1.25;margin:0 0 10px}.heading p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#12251c,#0b1712);border:1px solid var(--line);border-radius:18px;padding:23px}.ico{width:46px;height:46px;border-radius:13px;background:#1b4a34;color:var(--green);display:grid;place-items:center;font-size:22px}.card h3{margin:14px 0 7px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+.logic{display:grid;grid-template-columns:1fr 1fr;gap:18px}.logicbox{background:#0f2119;border:1px solid #2c6044;border-radius:18px;padding:24px}.logicbox h3{margin:0 0 8px}.logicbox p,.logicbox li{color:var(--muted);font-size:14px}.logicbox ul{padding-left:19px;margin-bottom:0}.pill{display:inline-block;border:1px solid #39664d;color:var(--green);border-radius:30px;padding:4px 10px;font-size:11px;font-weight:800;margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:20px;background:#0d1c16;border:1px solid var(--line);border-radius:15px}.step small{color:var(--green);font-weight:900;letter-spacing:1px}.step h3{margin:7px 0}.step p{margin:0;color:var(--muted);font-size:14px}
+.join{padding:43px 24px;text-align:center;background:linear-gradient(120deg,#16452f,#0b2117);border:1px solid #347451;border-radius:24px;box-shadow:0 20px 55px #0005}.join h2{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:0 0 9px}.join p{color:#c0d9ca;max-width:680px;margin:0 auto 22px}.actions.center{justify-content:center}
+.notice{border:1px solid #705d35;background:#1a1b14;border-radius:14px;padding:19px 20px;color:#d7ceb8;font-size:13px}.notice strong{color:var(--gold)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:25px 0 35px;color:#91a79a;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer a{text-decoration:underline}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:48px 0}.visual{min-height:280px}.cards,.steps,.logic{grid-template-columns:1fr}.trust{grid-template-columns:1fr}.trust div{padding:12px}section{padding:43px 0}.tag{display:none}.hero>div:first-child{text-align:center}.hero .eyebrow{justify-content:center}h1{letter-spacing:-1px}.lead{margin-left:auto;margin-right:auto}.actions{justify-content:center}.small{display:block}.join{padding:30px 18px}}
+</style>
+</head>
+<body>
+<header class="wrap"><a class="brand" href="#">TRADER <span>ROHAN</span></a><span class="tag">LEARN WITH LOGIC · TRADE WITH DISCIPLINE</span></header>
+<main>
+<section class="wrap hero">
+<div><div class="eyebrow"><i class="dot"></i> TRADING EDUCATION & COMMUNITY</div>
+<h1>অন্ধভাবে নয়,<br><span>লজিক বুঝে</span> ট্রেডিং শিখুন</h1>
+<p class="lead">শুধু Buy/Sell দেখে থেমে থাকবেন না—চার্টের পেছনের যুক্তি বুঝুন। Trader Rohan কমিউনিটিতে একদম বেসিক থেকে ট্রেডিং শিক্ষা, নিয়মিত মার্কেট অ্যানালাইসিস এবং লাইভ ট্রেডিং সেটআপ নিয়ে আলোচনা পাবেন। লক্ষ্য হলো নিজের বিশ্লেষণ ও ঝুঁকি বোঝার সক্ষমতা তৈরি করা।</p>
+<div class="actions"><a class="btn primary" href="https://t.me/Tradingbd7080" target="_blank" rel="noopener">✈ Telegram গ্রুপে যুক্ত হোন</a><a class="btn secondary" href="#learning">কী শিখবেন দেখুন ↓</a></div>
+<div class="small">শিক্ষামূলক কনটেন্ট • সচেতন সিদ্ধান্ত • লাভের কোনো নিশ্চয়তা নয়</div></div>
+<div class="visual"><div class="vtop"><span>TRADER ROHAN</span><span>MARKET STUDY</span></div><div class="chart"><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i></div><div class="vbottom"><span>Understand the chart</span><span>Manage your risk</span></div></div>
+</section>
+<div class="wrap trust"><div><b>শূন্য থেকে শেখা</b>বেসিক থেকে ধাপে ধাপে ধারণা</div><div><b>লজিকভিত্তিক আলোচনা</b>সেটআপের পেছনের কারণ বোঝা</div><div><b>রিস্ক সচেতনতা</b>ক্যাপিটাল ও ডিসিপ্লিনের গুরুত্ব</div></div>
+<section id="learning"><div class="wrap"><div class="heading"><h2>যা যা <span class="green">শিখতে পারবেন</span></h2><p>ট্রেডিংয়ের গুরুত্বপূর্ণ বিষয়গুলো সহজভাবে বুঝে নিজের দক্ষতা গড়ে তুলুন।</p></div>
+<div class="cards">
+<article class="card"><div class="ico">📚</div><h3>১. ট্রেডিং শিক্ষা</h3><p>একদম শূন্য থেকে ট্রেডিং শেখার সুযোগ। চার্ট রিডিং, ক্যান্ডেলস্টিক প্যাটার্ন, মার্কেট স্ট্রাকচার এবং সাপোর্ট-রেজিস্ট্যান্সসহ ট্রেডিংয়ের গুরুত্বপূর্ণ বিষয়গুলো সহজভাবে শিখতে পারবেন। লক্ষ্য শুধু ট্রেড শেখা নয়, বরং একজন দক্ষ ও আত্মবিশ্বাসী ট্রেডার হিসেবে নিজেকে গড়ে তোলার ভিত্তি তৈরি করা।</p></article>
+<article class="card"><div class="ico">📊</div><h3>২. মার্কেট অ্যানালাইসিস</h3><p>মার্কেটের প্রতিটি মুভমেন্টের পেছনের কারণ বুঝতে শিখুন। গুরুত্বপূর্ণ লেভেল চিহ্নিত করা, সম্ভাব্য ট্রেডিং সেটআপ খুঁজে বের করা এবং সঠিকভাবে মার্কেট বিশ্লেষণের কৌশল নিয়ে থাকবে নিয়মিত আলোচনা। নিজের বিশ্লেষণের ভিত্তিতে সিদ্ধান্ত নেওয়ার অভ্যাস গড়ে তুলুন।</p></article>
+<article class="card"><div class="ico">🛡️</div><h3>৩. রিস্ক ম্যানেজমেন্ট</h3><p>ট্রেডিংয়ে শুধু প্রফিট নয়, নিজের ক্যাপিটাল সুরক্ষিত রাখাও গুরুত্বপূর্ণ। ঝুঁকি নিয়ন্ত্রণ, সঠিক মানি ম্যানেজমেন্ট এবং আবেগ নিয়ন্ত্রণ করে ডিসিপ্লিনের সঙ্গে ট্রেড করার বিষয়গুলো শিখুন। কারণ একজন ট্রেডারের গুরুত্বপূর্ণ শক্তি হলো তার ডিসিপ্লিন।</p></article>
+</div></div></section>
+<section><div class="wrap"><div class="heading"><h2>শুধু সিগন্যাল নয়, <span class="green">কারণটাও বুঝুন</span></h2><p>সম্ভাব্য সেটআপ নিয়ে আলোচনা থেকে শেখার চেষ্টা করুন—অন্ধভাবে কোনো ট্রেড কপি নয়।</p></div>
+<div class="logic"><div class="logicbox"><span class="pill">MARKET BREAKDOWN</span><h3>লাইভ ট্রেডিং সেটআপ আলোচনা</h3><p>লাইভ মার্কেট পরিস্থিতি, গুরুত্বপূর্ণ লেভেল এবং সম্ভাব্য সেটআপ নিয়ে কমিউনিটিতে আলোচনা করা হয়। প্রতিটি বিশ্লেষণকে শেখার উপকরণ হিসেবে দেখুন এবং নিজের যাচাই ছাড়া কোনো সিদ্ধান্ত নেবেন না।</p></div>
+<div class="logicbox"><span class="pill">TRADE RESPONSIBLY</span><h3>ট্রেড নেওয়ার আগে ভাবুন</h3><ul><li>মার্কেটের অবস্থা ও সেটআপ নিজে যাচাই করুন।</li><li>সম্ভাব্য ক্ষতি ও ঝুঁকি আগে বিবেচনা করুন।</li><li>নিজের পরিকল্পনা ও ঝুঁকি-সহনশীলতা মেনে চলুন।</li><li>কোনো সিগন্যালকে নিশ্চিত লাভ বা ব্যক্তিগত আর্থিক পরামর্শ মনে করবেন না।</li></ul></div></div>
+</div></section>
+<section><div class="wrap"><div class="heading"><h2>কীভাবে <span class="green">যুক্ত হবেন?</span></h2><p>কমিউনিটিতে যোগ দিয়ে শেখা শুরু করুন।</p></div><div class="steps">
+<div class="step"><small>STEP 01</small><h3>Telegram-এ Join করুন</h3><p>নিচের বাটনে ক্লিক করে Trader Rohan Telegram কমিউনিটিতে প্রবেশ করুন।</p></div>
+<div class="step"><small>STEP 02</small><h3>কনটেন্ট ও নিয়ম দেখুন</h3><p>গ্রুপের নির্দেশনা, শিক্ষামূলক পোস্ট এবং মার্কেট আলোচনা অনুসরণ করুন।</p></div>
+<div class="step"><small>STEP 03</small><h3>শিখুন ও যাচাই করুন</h3><p>নিজে বিশ্লেষণ করার অভ্যাস গড়ুন এবং ঝুঁকি বুঝে সিদ্ধান্ত নিন।</p></div>
+</div></div></section>
+<section><div class="wrap join"><h2>আপনার ট্রেডিং শেখার যাত্রা শুরু করুন</h2><p>Trading Education, Market Analysis, Risk Management এবং Live Trading Setup Discussion সম্পর্কে জানতে Trader Rohan Telegram কমিউনিটিতে যুক্ত হোন।</p><div class="actions center"><a class="btn primary" href="https://t.me/Tradingbd7080" target="_blank" rel="noopener">✈ Telegram গ্রুপে Join করুন</a><a class="btn secondary" href="https://wa.me/601124217501" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ</a></div></div></section>
+
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Trader Rohan. All rights reserved.</span><span><a href="#learning">Learning</a> · Educational content only</span></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
